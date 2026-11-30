@@ -1,0 +1,26 @@
+{
+ "name": "거래명세표(견적서)",
+ "short_name": "거래명세표(견적서)",
+ "description": "거래명세표·견적서를 쉽게 작성하고 사진으로 저장·공유",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#2b323b",
+ "theme_color": "#2b323b",
+ "lang": "ko",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
